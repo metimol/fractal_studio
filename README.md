@@ -4,7 +4,7 @@ Fractal Studio is an Android application for [Fractal Platform](https://github.c
 
 ## Screenshot
 
-<img alt="Screenshot of the application" height="150" src="images/main_screenshot.png"/>
+<img alt="Screenshot of the application" height="450" src="images/main_screenshot.png"/>
 
 ## Features
 
